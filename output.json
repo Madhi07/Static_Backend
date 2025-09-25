@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "url": "https://example.com/",
+    "title": "Example Domain",
+    "total_elements": 5,
+    "unique_elements": 5
+  },
+  "web_elements": [
+    {
+      "url": "https://example.com/",
+      "ddt_id": "142"
+    },
+    {
+      "tag": "h1",
+      "text": "Example Domain",
+      "attributes": {},
+      "is_displayed": true,
+      "is_enabled": true,
+      "xpath": "/html/body/div[1]/h1[1]",
+      "child_element": [],
+      "ddt_id": "142"
+    },
+    {
+      "tag": "p",
+      "text": "This domain is for use in illustrative examples in documents. You may use this\n    domain in literature without prior coordination or asking for permission.",
+      "attributes": {},
+      "is_displayed": true,
+      "is_enabled": true,
+      "xpath": "/html/body/div[1]/p[1]",
+      "child_element": [],
+      "ddt_id": "142"
+    },
+    {
+      "tag": "p",
+      "text": "",
+      "attributes": {},
+      "is_displayed": true,
+      "is_enabled": true,
+      "xpath": "/html/body/div[1]/p[2]",
+      "child_element": [],
+      "ddt_id": "142"
+    },
+    {
+      "tag": "a",
+      "text": "More information...",
+      "attributes": {
+        "href": "https://www.iana.org/domains/example"
+      },
+      "is_displayed": true,
+      "is_enabled": true,
+      "xpath": "/html/body/div[1]/p[2]/a[1]",
+      "child_element": [],
+      "ddt_id": "142"
+    }
+  ]
+}
